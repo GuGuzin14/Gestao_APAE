@@ -1,0 +1,309 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+head {
+    font-family: Arial, sans-serif;
+    background-color: rgb(42,62,133);
+    color: #fff;
+    line-height: 1.6;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(194,201,229);
+    color: #fff;
+    line-height: 1.6;
+}
+
+header {
+    background-color: rgb(42,62,133);
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    position: relative;
+}
+header a{
+    padding: 0;
+    margin: 20px;
+    display: flex;
+    justify-content: right;
+    align-items: right ;
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: #fff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+header .logo {
+    max-width: 100px;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .logo img {
+    width: 200px;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cabecalho-logout {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+#cabecalho-logout a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+}
+
+#cabecalho-logout a:hover {
+    background-color: #fff;
+    color: rgb(190,188,175);
+}
+
+/* Estilo da sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #1e3a72;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: -250px; /* Escondida fora da tela inicialmente */
+    padding-top: 60px;
+    overflow-y: auto;
+    transition: left 0.3s; /* Transição suave ao abrir/fechar */
+}
+
+/* Estilo da lista */
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Estilo dos itens da lista */
+.sidebar li {
+    text-align: left;
+    cursor: pointer;
+    margin-left: 10px;
+    margin: 20px;
+}
+
+/* Estilo dos links */
+.sidebar a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #ffcc00;
+    color: #000;
+}
+
+.sidebar a:focus {
+    outline: 2px solid #ffcc00;
+}
+
+/* Estilo da barra de rolagem */
+.sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 204, 0, 0.5);
+    border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 204, 0, 0.7);
+}
+
+/* Botão de menu */
+.menu-btn {
+    position: fixed;
+    font-family: Arial, sans-serif;
+    top: 15px;
+    left: 15px;
+    background-color: #1e3a72;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 1000; /* Ficar acima de outros elementos */
+}
+
+/* Quando a sidebar estiver aberta */
+.sidebar.open {
+    left: 0;
+}
+.sidebar-section {
+    display: none;
+}
+.sidebar-section.open {
+    display: block;
+}
+section {
+    cursor: pointer;
+}
+
+/* Estilo da visualização dentro da sidebar */
+.sidebar #visualizacoes, #cotacoes {
+    padding: 20px;
+    background-color: #2a3e85;
+    color: white;
+    border-radius: 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.sidebar #visualizacoes h2, #cotacoes h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.sidebar #visualizacoes p, #cotacoes p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Estilo do cadastro dentro da sidebar */
+.sidebar #cadastros {
+    padding: 20px;
+    background-color: #2a3e85;
+    color: white;
+    border-radius: 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+.sidebar #cadastros button, #cotacoes button, #visualizacoes button {
+    background-color: #ffcc00;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.sidebar .cadastro button:hover, #cotacoes button:hover, #visualizacoes button:hover {
+    background-color: #e6b800;
+}
+
+#conteudo {
+    width: 350px;
+    height: auto;
+    margin: 20px auto;
+    overflow: hidden;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgb(42,62,133);
+}
+#conteudo #role {
+    background-color:rgb(253,184,19);
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+#conteudo button {
+    background-color: rgb(253,184,19);
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+#conteudo #cadastrar, #cadastro {
+    background-color: rgb(101,181,96);
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+#conteudo #senha {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+#conteudo #email {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+#conteudo button:hover {
+    background-color: #ddd;
+    color: #333;
+}
+#conteudo #cadastrar:hover {
+    background-color: #ddd;
+    color: #333;
+}
